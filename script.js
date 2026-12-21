@@ -33,22 +33,28 @@ profilePhoto.addEventListener('animationend', (event) => {
   }
 });
 
-// Portfolio image preview (dialog)
-const portfolioImageButton = document.querySelector('.image-preview-button');
-const portfolioImageDialog = document.getElementById('portfolioImageDialog');
-const closePortfolioImageButton = portfolioImageDialog.querySelector('.image-dialog-close');
+// Project image preview (one image at a time)
+const imagePreviewButtons = document.querySelectorAll('.image-preview-button');
+const imagePreviewDialog = document.getElementById('imagePreviewDialog');
+const imagePreviewDialogImage = document.getElementById('imagePreviewDialogImage');
+const closeImagePreviewButton = imagePreviewDialog.querySelector('.image-dialog-close');
 
-portfolioImageButton.addEventListener('click', () => {
-  portfolioImageDialog.showModal();
+imagePreviewButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const image = button.querySelector('img');
+    imagePreviewDialogImage.src = image.src;
+    imagePreviewDialogImage.alt = image.alt;
+    imagePreviewDialog.showModal();
+  });
 });
 
-closePortfolioImageButton.addEventListener('click', () => {
-  portfolioImageDialog.close();
+closeImagePreviewButton.addEventListener('click', () => {
+  imagePreviewDialog.close();
 });
 
-portfolioImageDialog.addEventListener('click', (event) => {
-  if (event.target === portfolioImageDialog) {
-    portfolioImageDialog.close();
+imagePreviewDialog.addEventListener('click', (event) => {
+  if (event.target === imagePreviewDialog) {
+    imagePreviewDialog.close();
   }
 });
 

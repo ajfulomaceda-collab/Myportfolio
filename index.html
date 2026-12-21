@@ -62,7 +62,7 @@
         <div class="stats">
 
           <div class="stat">
-            <strong>3</strong>
+            <strong>2</strong>
             <span>Projects Completed</span>
           </div>
 
@@ -129,9 +129,7 @@
 
         <div class="frame">
 
-          <button type="button" class="profile-photo-button" aria-label="Flip portrait">
-            <img src="aj.png" alt="Ajay Boy" class="profile-photo">
-          </button>
+          <div class="photo-placeholder">Your photo</div>
 
         </div>
 
@@ -147,7 +145,9 @@
 
         <div class="frame">
 
-          <div class="photo-placeholder">Your photo</div>
+          <button type="button" class="profile-photo-button" aria-label="Flip portrait">
+            <img src="aj.png" alt="Ajay Boy" class="profile-photo">
+          </button>
 
         </div>
 
@@ -249,7 +249,11 @@
 
         <article class="card project">
 
-          <div class="thumb">Project image</div>
+          <div class="thumb">
+            <button type="button" class="image-preview-button" aria-label="View full-size E-Load Kiosk image">
+              <img class="kiosk-image" src="kiosk.png" alt="Screenshot of the E-Load Kiosk project">
+            </button>
+          </div>
 
           <h3>E-Load Kiosk</h3>
 
@@ -270,9 +274,11 @@
 
           <h3>Portfolio Website</h3>
 
-          <p>
+          <p class="portfolio-description">
             A personal portfolio website showcasing my skills,
-            services, and projects.
+            services, and projects. It features a responsive layout
+            for desktop and mobile devices. Visitors can learn more
+            about me and contact me through the site.
           </p>
 
         </article>
@@ -294,9 +300,9 @@
 
     </section>
 
-    <dialog id="portfolioImageDialog" class="image-dialog" aria-label="Portfolio image preview">
+    <dialog id="imagePreviewDialog" class="image-dialog" aria-label="Project image preview">
       <button type="button" class="image-dialog-close" aria-label="Close image preview">&times;</button>
-      <img src="my_portfolio.png" alt="Full-size screenshot of my portfolio website">
+      <img id="imagePreviewDialogImage" src="my_portfolio.png" alt="Full-size screenshot of my portfolio website">
     </dialog>
 
 

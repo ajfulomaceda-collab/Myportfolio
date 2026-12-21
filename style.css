@@ -250,7 +250,7 @@ h2 span {
   transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
 }
 
-.hero-photo .profile-photo {
+.about-photo .profile-photo {
   transition: transform .45s ease, filter .45s ease;
 }
 
@@ -270,19 +270,19 @@ h2 span {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero-photo .profile-photo.is-flipping {
+  .about-photo .profile-photo.is-flipping {
     animation: portrait-flip .8s ease-in-out;
   }
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .hero-photo .frame:hover {
+  .about-photo .frame:hover {
     transform: translateY(-8px);
     border-color: var(--accent-text);
     box-shadow: 0 16px 48px rgba(229, 32, 42, .4);
   }
 
-  .hero-photo .frame:hover .profile-photo {
+  .about-photo .frame:hover .profile-photo {
     transform: scale(1.035);
     filter: saturate(1.08) contrast(1.03);
   }
@@ -428,6 +428,10 @@ h2 span {
   font-size: 15px;
 }
 
+.project .portfolio-description {
+  font-size: 16px;
+}
+
 .thumb {
   aspect-ratio: 4 / 3;
   background: #18181d;
@@ -444,6 +448,12 @@ h2 span {
   height: 100%;
   object-fit: cover;
   border-radius: 14px;
+}
+
+.thumb .kiosk-image {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .image-preview-button {
